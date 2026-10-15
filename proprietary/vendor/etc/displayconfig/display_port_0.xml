@@ -202,7 +202,7 @@
         <item>0.0245175125</item> <!-- 4: SUN, 50 nits (50-1)/(1400-1)*(0.7-0)+0 -->
     </dozeBrightnessSensorValueToBrightness>
 
-    <proxSensor featureFlag="com.android.server.display.feature.flags.use_fusion_prox_sensor">
+    <proxSensor>
         <type>com.google.sensor.prox_voice_call</type>
         <name>Proximity(Voice Calls) Sensor (wake-up)</name>
     </proxSensor>

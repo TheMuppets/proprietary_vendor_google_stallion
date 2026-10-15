@@ -11,5 +11,6 @@
   "reg_on_delay_ms": 100,
   "bt_power_controlled_by_lpp": true,
   "low_power_mode_enabled": true,
-  "hp_uart_skip_suspend_enabled": true
+  "hp_uart_skip_suspend_enabled": true,
+  "using_realtime_thread": true
 }
